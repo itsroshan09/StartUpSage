@@ -26,3 +26,7 @@ Start with a synthetic course in `courses` and check its homepage card. Then fol
 ## Demo scope
 
 Use synthetic data and keep the server on localhost. Review authentication, input handling and access to database exports before hosting this project.
+
+## License
+
+This project is licensed under the MIT License.
